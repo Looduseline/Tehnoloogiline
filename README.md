@@ -1,0 +1,2 @@
+# Tehnoloogiline
+Tehnoloogiline 
